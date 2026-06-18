@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+run.log
+run.err
+.env
+.DS_Store
+
+# сгенерированный вывод — реальные задачи пользователя, не часть инструмента
+plan.json
+weekly_plan.html
