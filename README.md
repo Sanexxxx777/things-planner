@@ -42,4 +42,4 @@ launchctl load ~/Library/LaunchAgents/com.sasha.things-planner.plist
 
 ## Author
 
-[Aleksandr Shulgin](https://github.com/Sanexxxx777)
+[Aleksandr Shulgin](https://github.com/Sanexxxx777) (@Aleksandr_NFA)
