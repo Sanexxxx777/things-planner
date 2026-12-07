@@ -8,7 +8,7 @@
     <key>ProgramArguments</key>
     <array>
         <string>/bin/bash</string>
-        <string>/Users/sasha/things-planner/run.sh</string>
+        <string>/Users/YOUR_USER/things-planner/run.sh</string>
     </array>
 
     <!-- Каждый понедельник в 09:00 по локальному времени Mac -->
@@ -25,13 +25,13 @@
     <key>EnvironmentVariables</key>
     <dict>
         <key>PATH</key>
-        <string>/Users/sasha/.npm-global/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <string>/Users/YOUR_USER/.npm-global/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     </dict>
 
     <key>StandardOutPath</key>
-    <string>/Users/sasha/things-planner/run.log</string>
+    <string>/Users/YOUR_USER/things-planner/run.log</string>
     <key>StandardErrorPath</key>
-    <string>/Users/sasha/things-planner/run.err</string>
+    <string>/Users/YOUR_USER/things-planner/run.err</string>
 
     <key>RunAtLoad</key>
     <false/>
