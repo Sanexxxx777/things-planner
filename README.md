@@ -32,7 +32,7 @@ DRY_RUN=1 bash run.sh    # preview only, no writes to Things
 
 Both modes write `plan.json` and open `weekly_plan.html` in the browser.
 
-To automate it weekly, copy `com.sasha.things-planner.plist` into `~/Library/LaunchAgents/` (adjust the paths for your own username), then:
+To automate it weekly, copy `com.sasha.things-planner.plist` into `~/Library/LaunchAgents/` (replace `YOUR_USER` with your macOS username and point it at your clone), then:
 
 ```bash
 launchctl load ~/Library/LaunchAgents/com.sasha.things-planner.plist
