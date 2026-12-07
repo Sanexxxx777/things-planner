@@ -3,7 +3,7 @@
 #                          DRY_RUN=1 bash run.sh (превью без изменений в Things)
 set -uo pipefail
 
-export PATH="/Users/sasha/.npm-global/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export PATH="$HOME/.npm-global/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 BASE="$(cd "$(dirname "$0")" && pwd)"
 cd "$BASE"
 
